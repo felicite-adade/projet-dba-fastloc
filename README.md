@@ -58,10 +58,10 @@ Assurez-vous que **PostgreSQL** (version 16 ou supérieure) et l'outil de ligne 
 
 ## Auteurs
 
-ADADE Félécité (LF-IABD-S6)
-AMEGAN Séna Malson (LF-IABD-S6)
-BITORI Essoham Martin (LF-IS-S6)
-TOSSIM Tissiou Essowaza Salomon (LF-IABD-S6)
+ADADE Félécité (LF-IABD)
+AMEGAN Séna Malson (LF-IABD)
+BITORI Essoham Martin (LF-IS)
+TOSSIM Tissiou Essowaza Salomon (LF-IABD)
 
 ## Encadrement
 Projet supervisé par le Dr. ANKPA Manawa.
